@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Mars: Um Guia para o Colonizador</title>
+    <meta name="description" content="Um guia interativo completo para a colonização de Marte, cobrindo história, habitats, tecnologia, rovers, tripulação, diários de missão e FAQs.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="script.js" defer></script>
+    
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="#">MARS EXPLORER</a></h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#overview">Visão Geral</a></li>
+                    <li><a href="#timeline">Linha do Tempo</a></li>
+                    <li><a href="#habitats">Habitats</a></li>
+                    <li><a href="#tech">Tecnologia</a></li>
+                    <li><a href="#rovers">Rovers</a></li>
+                    <li><a href="#crew">Tripulação</a></li>
+                    <li><a href="#mission-log">Diário</a></li>
+                    <li><a href="#gallery">Galeria</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle">Alternar Tema</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h2>Bem-vindo à Fronteira Final</h2>
+                <p>Seu guia essencial para a vida, trabalho e exploração no Planeta Vermelho.</p>
+                <div class="countdown-container">
+                    <h3>Próximo Lançamento de Suprimentos em:</h3>
+                    <div id="countdown" class="countdown">
+                        <div><span id="days">00</span> Dias</div>
+                        <div><span id="hours">00</span> Horas</div>
+                        <div><span id="minutes">00</span> Minutos</div>
+                        <div><span id="seconds">00</span> Segundos</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="overview" class="content-section">
+            <div class="container">
+                <h2>Visão Geral de Marte</h2>
+                <div class="overview-grid">
+                    <div class="overview-item">
+                        <img src="images/mars-surface.jpg" alt="Superfície de Marte" class="overview-img">
+                        <h3>O Planeta Vermelho</h3>
+                        <p>Marte, o quarto planeta a partir do Sol, é um mundo desértico e frio. O diâmetro de Marte é metade do da Terra, e seu dia é apenas um pouco mais longo. As estações de Marte são mais extremas que as da Terra porque tem uma órbita mais elíptica.</p>
+                        <p>Apesar de seu ambiente hostil, Marte é o planeta mais explorado do nosso sistema solar e o único que enviamos rovers para percorrer a paisagem alienígena. A exploração futura pode descobrir o potencial para a vida.</p>
+                        <h4>Fatos Rápidos Comparativos:</h4>
+                        <ul>
+                            <li><strong>Gravidade:</strong> 3.71 m/s² (38% da Terra)</li>
+                            <li><strong>Temperatura Média:</strong> -62°C (Média da Terra: 14°C)</li>
+                            <li><strong>Comprimento do Dia (Sol):</strong> 24 horas e 37 minutos</li>
+                            <li><strong>Comprimento do Ano:</strong> 687 dias terrestres</li>
+                            <li><strong>Atmosfera:</strong> 95% Dióxido de Carbono, muito fina.</li>
+                        </ul>
+                    </div>
+                    <div class="overview-item">
+                        <img src="images/colony.jpg" alt="Colônia em Marte" class="overview-img">
+                        <h3>O Projeto de Colonização</h3>
+                        <p>A colonização de Marte é um empreendimento monumental que exige o auge da engenhosidade humana. O objetivo é estabelecer um posto avançado autossustentável, que servirá como um centro para a pesquisa científica e um trampolim para uma maior exploração do sistema solar.</p>
+                        <p>O projeto envolve várias fases, desde o envio de missões robóticas para preparar o terreno, até o estabelecimento dos primeiros habitats humanos e o desenvolvimento da agricultura em ambiente controlado. A segurança e o bem-estar dos colonos são a principal prioridade.</p>
+                        <h4>Objetivos Principais da Missão:</h4>
+                        <ul>
+                            <li>Estabelecer presença humana permanente e autossuficiente.</li>
+                            <li>Conduzir pesquisa científica de ponta sobre astrobiologia e geologia marciana.</li>
+                            <li>Desenvolver e testar tecnologias para sustentação de vida em ambientes extraterrestres.</li>
+                            <li>Servir como base para futuras missões a outros corpos celestes.</li>
+                            <li>Garantir a sobrevivência a longo prazo da espécie humana.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="timeline" class="content-section bg-dark">
+            <div class="container">
+                <h2>Linha do Tempo da Exploração Marciana</h2>
+                <p class="section-subtitle">Marcos importantes na nossa jornada para o Planeta Vermelho.</p>
+                <ul class="timeline">
+                    <li class="timeline-item">
+                        <div class="timeline-date">1965</div>
+                        <div class="timeline-content">
+                            <h3>Mariner 4</h3>
+                            <p>A primeira missão bem-sucedida a sobrevoar Marte, retornando as primeiras imagens em close da superfície de outro planeta.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-date">1976</div>
+                        <div class="timeline-content">
+                            <h3>Viking 1</h3>
+                            <p>Realiza o primeiro pouso bem-sucedido em Marte e opera por mais de seis anos, conduzindo experimentos para detectar vida.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-date">1997</div>
+                        <div class="timeline-content">
+                            <h3>Mars Pathfinder & Sojourner</h3>
+                            <p>O primeiro rover, Sojourner, explora a área ao redor do local de pouso, demonstrando a viabilidade da exploração móvel robótica.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-date">2004</div>
+                        <div class="timeline-content">
+                            <h3>Rovers Spirit & Opportunity</h3>
+                            <p>Dois rovers gêmeos pousam em lados opostos de Marte. Ambos encontram evidências de um passado com água líquida. Opportunity opera por mais de 14 anos.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-date">2012</div>
+                        <div class="timeline-content">
+                            <h3>Rover Curiosity</h3>
+                            <p>Um laboratório de ciências do tamanho de um carro pousa na Cratera Gale e descobre que a antiga Marte tinha os ingredientes químicos certos para sustentar vida microbiana.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-date">2021</div>
+                        <div class="timeline-content">
+                            <h3>Rover Perseverance & Helicóptero Ingenuity</h3>
+                            <p>Perseverance pousa para procurar sinais de vida microbiana passada e coletar amostras para um futuro retorno à Terra. Ingenuity realiza o primeiro voo motorizado e controlado em outro planeta.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-date">2035 (Projetado)</div>
+                        <div class="timeline-content">
+                            <h3>Primeira Missão Tripulada</h3>
+                            <p>A primeira tripulação humana está projetada para pousar em Marte, estabelecendo o primeiro posto avançado e iniciando a era da colonização.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="habitats" class="content-section">
+            <div class="container">
+                <h2>Módulos de Habitat Detalhados</h2>
+                <p class="section-subtitle">Nossos lares longe da Terra, projetados para segurança, pesquisa e sustentabilidade.</p>
+                <div class="card-container">
+                    <div class="card">
+                        <img src="images/habitat-biodome.jpg" alt="Biodomo" class="card-img">
+                        <div class="card-content">
+                            <h3>Biodomo Alfa</h3>
+                            <p>O coração agrícola da colônia. Utiliza hidroponia e aeroponia para cultivar alimentos frescos, essenciais para a dieta e o moral dos colonos.</p>
+                            <dl class="specs-list">
+                                <dt>Área de Cultivo:</dt>
+                                <dd>500 m²</dd>
+                                <dt>Atmosfera:</dt>
+                                <dd>Controlada (N₂, O₂, CO₂)</dd>
+                                <dt>Iluminação:</dt>
+                                <dd>LEDs de espectro total</dd>
+                                <dt>Produção Anual:</dt>
+                                <dd>~2.500 kg de biomassa</dd>
+                            </dl>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/habitat-lab.jpg" alt="Laboratório de Pesquisa" class="card-img">
+                        <div class="card-content">
+                            <h3>Laboratório Titã</h3>
+                            <p>Equipado com instrumentos de última geração para análise geológica, astrobiologia e física atmosférica. Onde as próximas grandes descobertas acontecerão.</p>
+                            <dl class="specs-list">
+                                <dt>Equipamentos Principais:</dt>
+                                <dd>Espectrômetro de massa, Microscópio eletrônico, Sequenciador de DNA</dd>
+                                <dt>Nível de Biossegurança:</dt>
+                                <dd>BSL-2</dd>
+                                <dt>Área de Análise:</dt>
+                                <dd>150 m²</dd>
+                            </dl>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/habitat-living.jpg" alt="Alojamentos" class="card-img">
+                        <div class="card-content">
+                            <h3>Alojamentos 'Endurance'</h3>
+                            <p>Módulos de vida pessoal, projetados para oferecer conforto e privacidade. Protegidos contra radiação e com sistemas de suporte à vida redundantes.</p>
+                            <dl class="specs-list">
+                                <dt>Capacidade:</dt>
+                                <dd>8 Colonos</dd>
+                                <dt>Blindagem de Radiação:</dt>
+                                <dd>Polietileno de alta densidade e regolito compactado</dd>
+                                <dt>Recursos:</dt>
+                                <dd>Quartos privados, área comum, centro de fitness</dd>
+                            </dl>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/habitat-comms.jpg" alt="Centro de Comunicação" class="card-img">
+                        <div class="card-content">
+                            <h3>Centro de Comunicações 'Orion'</h3>
+                            <p>O elo vital com a Terra. Garante a transmissão de dados de pesquisa e a comunicação pessoal dos colonos com suas famílias.</p>
+                            <dl class="specs-list">
+                                <dt>Antena Principal:</dt>
+                                <dd>Prato de 5 metros de diâmetro</dd>
+                                <dt>Taxa de Transferência Máx:</dt>
+                                <dd>2 Mbps (dependendo da posição dos planetas)</dd>
+                                <dt>Delay Médio:</dt>
+                                <dd>12.5 minutos (one-way)</dd>
+                            </dl>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tech" class="content-section bg-dark">
+            <div class="container">
+                <h2>Tecnologias Essenciais</h2>
+                <p class="section-subtitle">Inovações que tornam a vida em Marte possível.</p>
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <h4>Gerador de Oxigênio MOXIE-II</h4>
+                        <p><strong>Princípio:</strong> O Experimento de Utilização de Recursos In-Situ de Oxigênio em Marte (MOXIE) demonstra uma maneira de converter a fina atmosfera marciana, rica em dióxido de carbono, em oxigênio puro através da eletrólise de óxido sólido.</p>
+                        <p><strong>Status:</strong> A versão de produção, MOXIE-II, pode gerar até 2 kg de O₂ por hora, suficiente para sustentar a tripulação e produzir propelente de foguete.</p>
+                    </div>
+                    <div class="tech-item">
+                        <h4>Painéis Solares de Perovskita</h4>
+                        <p><strong>Princípio:</strong> Arrays solares flexíveis e leves que utilizam células de perovskita, que são mais eficientes sob o espectro de luz marciano e mais resistentes à poeira e à radiação.</p>
+                        <p><strong>Status:</strong> A fazenda solar principal cobre uma área de 10.000 m² e gera uma média de 2 megawatts de potência, armazenada em baterias de estado sólido.</p>
+                    </div>
+                    <div class="tech-item">
+                        <h4>Sistema de Reciclagem de Água 'Aquarius'</h4>
+                        <p><strong>Princípio:</strong> Um sistema de circuito fechado que coleta toda a água residual (incluindo umidade do ar e urina), purificando-a através de um processo de destilação por compressão de vapor e filtração avançada.</p>
+                        <p><strong>Status:</strong> O sistema 'Aquarius' recupera 98% de toda a água, garantindo um suprimento sustentável para beber, cultivar alimentos e para a higiene.</p>
+                    </div>
+                    <div class="tech-item">
+                        <h4>Impressão 3D com Regolito</h4>
+                        <p><strong>Princípio:</strong> Uso de um aglutinante polimérico para fundir o solo marciano (regolito) em um material de construção resistente. Impressoras 3D robóticas podem construir habitats, barreiras de proteção e ferramentas.</p>
+                        <p><strong>Status:</strong> O habitat principal e as barreiras anti-radiação foram impressos in-situ, reduzindo drasticamente a massa de carga útil necessária da Terra.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="rovers" class="content-section">
+            <div class="container">
+                <h2>Frota de Rovers</h2>
+                <p class="section-subtitle">Nossos olhos, mãos e pernas na superfície marciana.</p>
+                <div class="rover-control-panel">
+                    <h3>Simulador de Controle do Rover 'Perseverance II'</h3>
+                    <div class="rover-display">
+                        <img src="images/rover.png" alt="Rover" id="rover-image" class="rover-image">
+                    </div>
+                    <div class="rover-buttons">
+                        <button id="rover-left" class="btn">Mover para Esquerda</button>
+                        <button id="rover-center" class="btn">Centralizar</button>
+                        <button id="rover-right" class="btn">Mover para Direita</button>
+                    </div>
+                </div>
+
+                <div class="table-container">
+                    <h3>Tabela de Especificações da Frota</h3>
+                    <table class="rover-specs-table">
+                        <thead>
+                            <tr>
+                                <th>Especificação</th>
+                                <th>'Badger' (Carga)</th>
+                                <th>'Seeker' (Exploração)</th>
+                                <th>'Perseverance II' (Ciência)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Função Primária</strong></td>
+                                <td>Transporte de carga e construção</td>
+                                <td>Exploração de longo alcance e mapeamento</td>
+                                <td>Laboratório científico móvel</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Fonte de Energia</strong></td>
+                                <td>Células de combustível de hidrogênio</td>
+                                <td>Radioisotope Thermoelectric Generator (RTG)</td>
+                                <td>RTG + Painéis solares auxiliares</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Velocidade Máxima</strong></td>
+                                <td>15 km/h (em terreno plano)</td>
+                                <td>5 km/h (navegação autônoma)</td>
+                                <td>2 km/h (durante análise)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Autonomia</strong></td>
+                                <td>200 km por recarga</td>
+                                <td>~100 Watts contínuos (~14 anos)</td>
+                                <td>~110 Watts contínuos (~14 anos)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Instrumentos Notáveis</strong></td>
+                                <td>Braço de guindaste (500kg), compartimento de carga</td>
+                                <td>Radar de penetração no solo, câmera panorâmica de alta resolução</td>
+                                <td>SuperCam, PIXL (análise química), broca de coleta de amostras</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Massa</strong></td>
+                                <td>2.500 kg</td>
+                                <td>950 kg</td>
+                                <td>1.050 kg</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="crew" class="content-section bg-dark">
+            <div class="container">
+                <h2>Conheça a Tripulação Pioneira</h2>
+                <p class="section-subtitle">Os corajosos homens e mulheres que chamam Marte de lar.</p>
+                <div class="crew-grid">
+                    <div class="crew-member">
+                        <img src="images/crew-1.jpg" alt="Comandante Eva Rostova" class="crew-photo">
+                        <h3>Comandante Eva Rostova</h3>
+                        <h4>Astrogeóloga & Líder da Missão</h4>
+                        <p>Com mais de 20 anos de experiência em geologia planetária, Eva lidera a missão com um foco inabalável na descoberta científica e na segurança da tripulação.</p>
+                    </div>
+                    <div class="crew-member">
+                        <img src="images/crew-2.jpg" alt="Dr. Kenji Tanaka" class="crew-photo">
+                        <h3>Dr. Kenji Tanaka</h3>
+                        <h4>Engenheiro Chefe & Especialista em Robótica</h4>
+                        <p>Kenji é o gênio por trás da manutenção dos habitats e da frota de rovers. Sua habilidade para resolver problemas é lendária.</p>
+                    </div>
+                    <div class="crew-member">
+                        <img src="images/crew-3.jpg" alt="Dra. Lena Hansen" class="crew-photo">
+                        <h3>Dra. Lena Hansen</h3>
+                        <h4>Médica & Exobióloga</h4>
+                        <p>Responsável pela saúde da tripulação e pela busca de vida microbiana. Lena supervisiona o Biodomo e os experimentos biológicos.</p>
+                    </div>
+                    <div class="crew-member">
+                        <img src="images/crew-4.jpg" alt="Major Alex Carter" class="crew-photo">
+                        <h3>Major Alex Carter</h3>
+                        <h4>Piloto & Especialista em Operações</h4>
+                        <p>Ex-piloto de testes, Alex é responsável pelas operações extraveiculares (EVAs) e pela logística de suprimentos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="mission-log" class="content-section">
+            <div class="container">
+                <h2>Diário de Bordo da Missão</h2>
+                <p class="section-subtitle">Acompanhe as últimas atividades e descobertas da equipe.</p>
+                <div class="log-controls">
+                    <input type="text" id="log-search" placeholder="Filtrar entradas do diário...">
+                    <button id="load-more-logs" class="btn">Carregar Entradas Antigas</button>
+                </div>
+                <div id="log-container" class="log-container">
+                    </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="content-section bg-dark">
+            <div class="container">
+                <h2>Galeria de Marte</h2>
+                <p class="section-subtitle">Imagens impressionantes capturadas por nossos exploradores e satélites.</p>
+                <div class="gallery-grid">
+                    <img src="images/gallery-1.jpg" alt="Valles Marineris" class="gallery-item">
+                    <img src="images/gallery-2.jpg" alt="Polo Norte de Marte" class="gallery-item">
+                    <img src="images/gallery-3.jpg" alt="Cratera Gale" class="gallery-item">
+                    <img src="images/gallery-4.jpg" alt="Pôr do sol azul em Marte" class="gallery-item">
+                    <img src="images/gallery-5.jpg" alt="Dunas de areia" class="gallery-item">
+                    <img src="images/gallery-6.jpg" alt="Rocha marciana em close" class="gallery-item">
+                    <img src="images/gallery-7.jpg" alt="Rover Curiosity" class="gallery-item">
+                    <img src="images/gallery-8.jpg" alt="Vista orbital de Marte" class="gallery-item">
+                </div>
+            </div>
+        </section>
+
+        <div id="gallery-modal" class="modal">
+            <span class="close-modal">&times;</span>
+            <img class="modal-content" id="modal-image">
+            <div id="caption"></div>
+        </div>
+        
+        <section id="faq" class="content-section">
+            <div class="container">
+                <h2>Perguntas Frequentes (FAQ)</h2>
+                <p class="section-subtitle">Respostas para as perguntas mais comuns sobre a vida em Marte.</p>
+                <div class="faq-container">
+                    <details class="faq-item">
+                        <summary class="faq-question">Como a tripulação lida com a radiação espacial?</summary>
+                        <div class="faq-answer">
+                            <p>A proteção contra a radiação é uma prioridade máxima. Nossos habitats são construídos com várias camadas, incluindo uma blindagem de polietileno de alta densidade e são cobertos por vários metros de regolito marciano compactado, que é um excelente bloqueador de raios cósmicos. Durante as tempestades solares, a tripulação se abriga em um "santuário" central com blindagem reforçada. Os trajes espaciais também possuem camadas de proteção para as atividades extraveiculares.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary class="faq-question">De onde vêm a comida e a água?</summary>
+                        <div class="faq-answer">
+                            <p>A água é primariamente extraída do gelo subterrâneo encontrado perto dos polos marcianos. Ela é então purificada e reciclada com quase 100% de eficiência pelo nosso Sistema de Suporte à Vida. A comida é cultivada no Biodomo Alfa, que utiliza técnicas avançadas de hidroponia e aeroponia para cultivar uma variedade de vegetais, como alface, tomate, batata e soja. Suplementos proteicos e de vitaminas são trazidos da Terra, mas o objetivo é a autossuficiência total.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary class="faq-question">Como é a comunicação com a Terra?</summary>
+                        <div class="faq-answer">
+                            <p>A comunicação ocorre através da Rede de Espaço Profundo (Deep Space Network), usando sinais de rádio. Devido às distâncias planetárias, há um atraso significativo que varia de 4 a 24 minutos para um sinal viajar em uma direção. Isso significa que conversas em tempo real são impossíveis. A maior parte da comunicação é feita por mensagens de texto, e-mails e pacotes de dados de vídeo pré-gravados.</p>
+                        </div>
+                    </details>
+                     <details class="faq-item">
+                        <summary class="faq-question">Qual é o maior desafio psicológico para a tripulação?</summary>
+                        <div class="faq-answer">
+                            <p>O isolamento e o confinamento são os maiores desafios. Estar a milhões de quilômetros de casa, em um ambiente pequeno e com o mesmo grupo de pessoas por anos, é extremamente exigente. Para combater isso, a tripulação segue uma rotina rigorosa de trabalho, exercícios físicos e tempo de lazer. Acesso a realidade virtual, hobbies e comunicação regular (mesmo com atraso) com a família são essenciais para a saúde mental.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section bg-dark">
+            <div class="container">
+                <h2>Entre em Contato com o Controle da Missão</h2>
+                <p class="section-subtitle">Envie suas perguntas ou mensagens de apoio para a equipe em Marte.</p>
+                <form id="contact-form" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Seu Nome:</label>
+                        <input type="text" id="name" name="name" required>
+                        <p class="error-message"></p>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Seu E-mail:</label>
+                        <input type="email" id="email" name="email" required>
+                        <p class="error-message"></p>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Sua Mensagem:</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                        <p class="error-message"></p>
+                    </div>
+                    <button type="submit" class="btn">Enviar Mensagem</button>
+                    <div id="form-status"></div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>Sobre a Iniciativa</h4>
+                    <p>A Iniciativa de Exploração de Marte é um consórcio internacional dedicado a estabelecer uma presença humana permanente e sustentável em Marte.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#overview">Missão</a></li>
+                        <li><a href="#timeline">História</a></li>
+                        <li><a href="#crew">Tripulação</a></li>
+                        <li><a href="#gallery">Galeria</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="#">Dados da Missão</a></li>
+                        <li><a href="#">Publicações</a></li>
+                        <li><a href="#">Kit de Imprensa</a></li>
+                        <li><a href="#">Carreiras</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Siga a Missão</h4>
+                    <div class="social-links">
+                        <a href="#">Twitter</a>
+                        <a href="#">YouTube</a>
+                        <a href="#">Instagram</a>
+                    </div>
+                    <p class="contact-info">Controle da Missão: <br> +1 (555) MARS-EXP</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Mars Exploration Initiative. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <button id="back-to-top" class="back-to-top" title="Voltar ao topo">&uarr;</button>
+
+</body>
+</html>
